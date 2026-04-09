@@ -1,0 +1,239 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* CORES PRINCIPAIS */
+:root {
+  --verde: #2ecc71;
+  --verde-escuro: #27ae60;
+  --fundo: #f4fdf7;
+  --texto: #333;
+}
+
+/* BODY */
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--texto);
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: var(--verde);
+}
+
+/* BANNER */
+.banner {
+  padding: 60px;
+  background: linear-gradient(to right, #e8fff1, #ffffff);
+}
+
+.banner-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.banner .text {
+  max-width: 500px;
+}
+
+.banner h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  margin-bottom: 20px;
+}
+
+.banner img {
+  width: 350px;
+  border-radius: 15px;
+}
+
+/* BOTÃO */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--verde);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--verde-escuro);
+}
+
+/* SEÇÕES */
+section {
+  padding: 60px;
+}
+
+/* BOX GERAL */
+.boxx {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARDS */
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+}
+
+/* TÍTULOS */
+h2 {
+  margin-bottom: 20px;
+  color: var(--verde-escuro);
+}
+
+h3 {
+  margin-bottom: 10px;
+}
+
+/* LISTA */
+ul {
+  margin: 15px 0;
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
+
+/* CONTEÚDO (TEXTOS GRANDES) */
+.conteudo p {
+  margin-bottom: 15px;
+}
+
+/* DICAS */
+.dicas {
+  background: #eafff2;
+}
+
+/* CONTATO */
+.contato {
+  text-align: center;
+  background: white;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--verde);
+  color: white;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .banner-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner img {
+    width: 100%;
+  }
+
+  section {
+    padding: 30px;
+  }
+}/* BOTÕES */
+.modo {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+}
+
+.modo button {
+  margin-left: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #2ecc71;
+  color: white;
+  cursor: pointer;
+}
+
+.modo button:hover {
+  background: #27ae60;
+}
+
+/* MODO MOBILE FORÇADO */
+.mobile .banner-content {
+  flex-direction: column;
+  text-align: center;
+}
+
+.mobile .header {
+  flex-direction: column;
+}
+
+.mobile .menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mobile .grid {
+  grid-template-columns: 1fr;
+}
+
+.mobile section {
+  padding: 20px;
+}
